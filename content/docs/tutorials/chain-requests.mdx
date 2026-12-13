@@ -38,7 +38,7 @@ into `{{token}}`. A response of 400 or more, or one without the value, leaves th
 Instead of setting Bearer auth on every request, set it once on a folder.
 
 1. Make a folder `Orders` (<kbd>⇧</kbd><kbd>⌘</kbd><kbd>N</kbd>).
-2. Right-click **Orders** and choose **Folder Settings…**.
+2. Point at **Orders** and click the gear at the end of its row (or right-click it and choose **Folder Settings…**).
 3. In the **Auth** tab, set **Type** to **Bearer Token** and **Token** to `{{token}}`. Choose **Done**.
 4. Right-click **Orders**, choose **New Request**, and name it `List orders`. Set its URL to `{{baseURL}}/orders`.
 5. Open its **Auth** tab. **Type** is **Inherit**, and the **Uses** row says it takes the folder's Bearer Token.
